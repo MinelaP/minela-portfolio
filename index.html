@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minela — Software Engineer & UI/UX Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F8FAFC;
+    --text: #0F172A;
+    --card-bg: #FFFFFF;
+    --card-border: #E2E8F0;
+    --accent: #A855F7;
+    --accent-soft: rgba(168, 85, 247, 0.1);
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html, body {
+    height: 100%;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 24px;
+  }
+
+  .card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 20px;
+    padding: 56px 48px;
+    max-width: 460px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px rgba(15, 23, 42, 0.04);
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 500;
+    font-size: 13px;
+    letter-spacing: 0.02em;
+    padding: 8px 16px;
+    border-radius: 999px;
+    margin-bottom: 28px;
+  }
+
+  .badge-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: var(--accent);
+  }
+
+  h1 {
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+  }
+
+  .subtitle {
+    font-weight: 500;
+    font-size: 16px;
+    color: var(--text);
+    opacity: 0.75;
+    margin-bottom: 20px;
+  }
+
+  .note {
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--text);
+    opacity: 0.6;
+    max-width: 360px;
+    margin: 0 auto;
+  }
+
+  @media (max-width: 480px) {
+    .card {
+      padding: 40px 28px;
+      border-radius: 16px;
+    }
+
+    h1 {
+      font-size: 32px;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <main class="card">
+    <span class="badge">
+      <span class="badge-dot"></span>
+      Portfolio Coming Soon
+    </span>
+
+    <h1>Minela</h1>
+    <p class="subtitle">Software Engineer & UI/UX Developer</p>
+    <p class="note">I bridge the gap between UI/UX design and frontend development.</p>
+  </main>
+
+</body>
+</html>
